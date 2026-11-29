@@ -214,7 +214,7 @@ server.registerTool(
       "Search Cutshort, the India tech hiring site, by skill or role keyword and city. Returns one row per job with title, company, locations, remote type, experience, salary as shown, skills, posted date, and description.",
     annotations: {
       title: "Search Cutshort jobs",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
