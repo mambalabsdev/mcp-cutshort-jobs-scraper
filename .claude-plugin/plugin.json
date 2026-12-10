@@ -1,0 +1,51 @@
+{
+  "name": "mamba-cutshort-jobs-scraper",
+  "displayName": "Cutshort Jobs Scraper",
+  "version": "1.0.4",
+  "description": "MCP server for Cutshort Jobs Scraper: India tech job listings by skill and city.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/cutshort-jobs-scraper",
+  "repository": "https://github.com/mambalabsdev/mcp-cutshort-jobs-scraper",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "cutshort",
+    "jobs",
+    "india",
+    "tech-jobs",
+    "startup-jobs",
+    "hiring",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/cutshort-jobs-scraper",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-cutshort-jobs-scraper/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-cutshort-jobs-scraper": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-cutshort-jobs-scraper@1.0.4"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
