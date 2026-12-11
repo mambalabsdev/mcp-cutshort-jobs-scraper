@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Cutshort Jobs Scraper actor on Apify. Cutshort jobs as rows.
 
+![Cutshort Jobs Scraper output sample](docs/screenshots/cutshort-jobs-scraper.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
