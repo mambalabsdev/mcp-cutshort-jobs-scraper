@@ -20,6 +20,8 @@ An MCP server for the Mamba Labs Cutshort Jobs Scraper actor on Apify. Cutshort 
 
 Takes skill or role keywords and Indian cities, or Cutshort URLs, and returns one row per job with title, company, locations, remote type, experience, salary as shown, skills, posted date, and description.
 
+New on 2026-12-11: every row also carries `company_jobs_in_listing`.
+
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
 ## Quick start
